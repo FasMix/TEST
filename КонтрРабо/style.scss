@@ -1,0 +1,432 @@
+@import url('https://fonts.googleapis.com/css2?family=Azeret+Mono:ital,wght@0,100..900;1,100..900&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Figtree:ital,wght@0,300..900;1,300..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lilita+One&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=PT+Mono&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+$wh: #FFFFFF;
+$bl: #6155F5;
+$black: #000000;
+
+body{
+    font-family: Urbanist;
+    background-color: aliceblue;
+}
+
+.container{
+    margin: 50px auto;
+    width: 1440px;
+    height: 2386px;
+    background-color: $wh;
+
+
+&__header{
+    width: 1319px;
+    height: 80px;
+    background-color: $bl;
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    margin: 0 auto;
+    gap: 10px;
+}
+
+&__logo1{
+    position: relative;
+    right: 233.5px;
+}
+
+&__hbtn{
+    border-radius: 60px;
+    width: 208px;
+    height: 51px;
+    margin-top: 14.5px;
+    background-color: $wh;
+    font-size: 25.69px;
+}
+
+&__hbtn:hover{
+    background-color: #8b84e0;
+    cursor: pointer;
+}
+
+&__hello{
+    text-align: center;
+    width: 103px;
+    height: 45px;
+    background-color: $wh;
+    border: solid 1.27px $black;
+    border-radius: 38.24px;
+    margin: 0 auto;
+    margin-top: 19px;
+}
+
+&__hel{
+    position: relative;
+    top: 9.5px;
+    font-size: 20px;
+}
+
+&__title{
+    margin-top: 10px;
+    text-align: center;
+    font-size: 95.57px;
+}
+
+&__li{
+    display: flex;
+    margin-left: 60px;
+    margin-top: 70px;
+}
+
+&__text{
+    position: relative;
+    left: 100px;
+    top: -20px;
+    line-height: 18px;
+    font-size: 20px;
+}
+
+&__ball{
+    width: 600px;
+    height: 300px;
+    background-color: $bl;
+    border-radius: 500px 500px 0 0;
+}
+
+&__age{
+    margin-left: 230px;
+    font-size: 20px;
+}
+
+&__people{
+    position: relative;
+    width: 800px;
+    height: 736px;
+    margin-top: -270px;
+    margin-left: -100px;
+}
+
+&__per{
+    width: 1308px;
+    height: 80px;
+    background-color: $bl;
+    position: absolute;
+    margin-left: 71px;
+    border-radius: 50px;
+    color: $wh;
+    font-size: 20px;
+}
+
+&__per:hover{
+    background-color: #4b42ac;
+    cursor: pointer;
+}
+
+&__vib{
+    margin-top: 180px;
+    margin-left: 71px;
+
+}
+
+&__title1{
+    font-size: 32px;
+}
+
+&__vib1{
+    width: 647px;
+    height: 222px;
+    background-color: $bl;
+    border-radius: 40px;
+}
+
+&__flex{
+    margin-top: 40px;
+    gap: 22px;
+    display: flex;
+}
+
+&__1{
+    margin-left: 36px;
+    margin-top: 46px;
+    display: flex;
+}
+
+&__2{
+     margin-left: 57px;
+}
+
+&__fi{
+    color: $wh;
+    font-size: 26px;
+}
+
+&__lin{
+    margin-top: 76px;
+    position: relative;
+    width: 260px;
+    height: 15px;
+    background-color: #D1D9FA;
+    border-radius: 50px;
+}
+
+&__lin::after{
+    content: "";
+    position: absolute;
+    margin-left: 0;
+    margin-top: 0;
+    width: 70%;
+    height: 100%;
+    background-color: #3150db;
+    border-radius: 50px;
+}
+
+&__footer{
+    width: 1320px;
+    height: 412px;
+    background-color: $bl;
+    margin: 100px 60px;
+    border-radius: 50px;
+}
+
+&__foo{
+    display: flex;
+    gap: 232px;
+    padding-top: 50px;
+    margin-left: 90px;
+    font-size: 20px;
+    line-height: 40px;
+    color: $wh;
+}
+
+&__p1{
+    color: rgb(197, 197, 197);
+    cursor: pointer;
+}
+
+&__p2{
+    color: $wh;
+    cursor: pointer;
+}
+
+&__p1:hover, &__p2:hover{
+    text-decoration: underline;
+    color: #000000;
+}
+
+&__pp{
+    display: flex;
+    gap: 750px;
+    margin-left: 90px;
+    margin-top: 128px;
+}
+}
+
+@media screen and (max-width: 768px) {
+
+  .container {
+    width: 100%;
+    height: auto;
+    padding: 20px;
+  }
+
+  .container__header {
+    width: 100%;
+    height: 60px;
+  }
+
+  .container__logo1 {
+    right: 0;
+    margin-right: auto;
+    margin-left: 20px;
+  }
+
+  .container__hbtn {
+    width: 90px;
+    height: 35px;
+    font-size: 14px;
+    margin-right: 100px;
+  }
+
+  .container__title {
+    font-size: 48px;
+  }
+
+  .container__li {
+    flex-direction: column;
+    align-items: center;
+    margin: 40px 0;
+    gap: 20px;
+  }
+
+  .container__text {
+    position: static;
+    text-align: center;
+    font-size: 14px;
+    line-height: 20px;
+  }
+
+  .container__age {
+    margin: 0;
+    text-align: center;
+  }
+
+  .container__ball {
+    width: 420px;
+    height: 210px;
+    margin: auto;
+  }
+
+  .container__people {
+    width: 420px;
+    height: auto;
+    margin: -70px auto 0;
+    display: block;
+  }
+
+  .container__lin{
+    width:220px;
+  }
+
+  .container__per {
+    width: 100%;
+    margin: 0;
+    position: static;
+    margin-top: 20px;
+  }
+
+  .container__vib {
+    margin: 80px auto;
+  }
+
+  .container__flex {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .container__vib1 {
+    width: 100%;
+    max-width: 500px;
+  }
+
+  .container__footer {
+    width: 100%;
+    height: auto;
+    margin: 60px auto;
+    padding: 40px 20px;
+  }
+
+  .container__foo {
+    flex-direction: column;
+    gap: 30px;
+    margin-left: 0;
+  }
+
+  .container__pp {
+    flex-direction: column;
+    gap: 20px;
+    margin-left: 0;
+    margin-top: 50px;
+  }
+
+}
+
+@media screen and (max-width:375px){
+
+  .container{
+    padding:15px;
+  }
+
+  .container__header{
+    height:50px;
+  }
+
+  .container__hbtn{
+    margin-right: 20px;
+    width:60px;
+    height:25px;
+    font-size:10px;
+  }
+
+  .container__logo1 img{
+    width:22px;
+  }
+
+  .container__hello{
+    width:70px;
+    height:28px;
+  }
+
+  .container__hel{
+    font-size:12px;
+    top:5px;
+  }
+
+  .container__title{
+    font-size:30px;
+  }
+
+  .container__text{
+    font-size:12px;
+    line-height:16px;
+  }
+
+  .container__ball{
+    width:260px;
+    height:130px;
+  }
+
+  .container__people{
+    width:250px;
+    margin-top: -37px;
+  }
+
+  .container__per{
+    height:45px;
+    font-size:12px;
+  }
+
+  .container__title1{
+    font-size:22px;
+  }
+
+  .container__vib1{
+    width:100%;
+    height:140px;
+    border-radius:25px;
+  }
+
+  .container__1{
+    margin:20px;
+    margin-top: 0px;
+  }
+
+  .container__2{
+    margin-left:20px;
+  }
+
+  .container__fi{
+    font-size:16px;
+  }
+
+  .container__lin{
+    width:100px;
+    height:8px;
+    margin-top:50px;
+  }
+
+  .container__footer{
+    border-radius:25px;
+  }
+
+  .container__foo{
+    font-size:14px;
+    line-height:28px;
+  }
+
+  .container__pp{
+    font-size:12px;
+  }
+
+}
